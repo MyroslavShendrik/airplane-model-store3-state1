@@ -10,7 +10,7 @@ export function Controls({ onHandleIncrement, onHandleDecrement }) {
       </button>
       <button
        className={css.buttonDecrement}
-       onClick={onHandleDecrement}>
+       onClick={onHandleDecrement}> 
         - 1
       </button>
     </div>

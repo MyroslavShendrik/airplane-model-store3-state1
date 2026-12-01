@@ -6,7 +6,7 @@ import PlanesList from "@/components/PlanesList/PlanesList.jsx"; //! ваніл�
 // import planes from "@/json/planes.json"; //! --> ✅✅✅Аліаси імпортів з абсолютними шляхами з jsconfig.json
 // import helicopters from "@/json/helicopters.json";
 import aircrafts from "@/json/aircrafts.json";
-
+import { Filtration } from "@/components/Filtration/Filtration.jsx";
 import css from "./App.module.css"; //! CSS-модулі
 
 console.log("airceafts:", aircrafts);
@@ -39,8 +39,8 @@ export class AppFiltration4 extends Component {
     });
   };
 
- biplaneFiltration = () => {
-  console.log("Клік в кнопку Біплани");
+  biplaneFiltration = () => {
+    console.log("Клік в кнопку Біплани");
     const types = "biplane"
     const biplanes = aircrafts.filter((item) =>
       item.aircraftType === types)
@@ -49,12 +49,12 @@ export class AppFiltration4 extends Component {
       title: "Магазин моделей біпланів",
       bgColor: "lightpink"
     });
- }
+  }
 
 
   helicopterFiltration = () => {
     console.log("Клік в кнопку Вертольоти");
-const types = "helicopter"
+    const types = "helicopter"
     const helicopter = aircrafts.filter((item) =>
       item.aircraftType === types)
     this.setState({
@@ -78,7 +78,7 @@ const types = "helicopter"
     return (
       <>
         {/* //! Filtration */}
-        <div className={css.filterBox}>
+        {/* <div className={css.filterBox}>
           <button className={css.button} onClick={this.allFiltration}>
             Всі
           </button>
@@ -90,9 +90,15 @@ const types = "helicopter"
           </button>
           <button className={css.button} onClick={this.helicopterFiltration}>
             Вертольоти
-          </button>
-        
-        </div>
+          </button> */}
+
+        {/* </div> */}
+        <Filtration
+          onAllFiltration={this.allFiltration}
+          onPlaneFiltration={this.planeFiltration}
+          onBiplaneFiltration={this.biplaneFiltration}
+          onHelicopterFiltration={this.helicopterFiltration}
+        />
         {/* //! список літальних апаратів */}
         <Section
           isOn={true}
