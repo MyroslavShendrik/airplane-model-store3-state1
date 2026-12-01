@@ -39,6 +39,19 @@ export class AppFiltration4 extends Component {
     });
   };
 
+ biplaneFiltration = () => {
+  console.log("Клік в кнопку Біплани");
+    const types = "biplane"
+    const biplanes = aircrafts.filter((item) =>
+      item.aircraftType === types)
+    this.setState({
+      aircraftsArr: biplanes,
+      title: "Магазин моделей біпланів",
+      bgColor: "lightpink"
+    });
+ }
+
+
   helicopterFiltration = () => {
     console.log("Клік в кнопку Вертольоти");
 const types = "helicopter"
@@ -72,9 +85,13 @@ const types = "helicopter"
           <button className={css.button} onClick={this.planeFiltration}>
             Літаки
           </button>
+          <button className={css.button} onClick={this.biplaneFiltration}>
+            Біблани
+          </button>
           <button className={css.button} onClick={this.helicopterFiltration}>
             Вертольоти
           </button>
+        
         </div>
         {/* //! список літальних апаратів */}
         <Section
