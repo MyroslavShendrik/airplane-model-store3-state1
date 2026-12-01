@@ -46,9 +46,11 @@ console.log("iconSize:", iconSize);
 
 // import {getManufacturingYears} from "@/utils/formatDateDuration.js"
 import {getManufacturingYears} from "@/utils"
+import {
+getBgColorTitle
+} from "@/utils";
 
 import css from "./PlaneItem.module.css";
-
 
 
 
@@ -89,7 +91,8 @@ export default function PlaneItem({
   price,
   description,
   startData,
-  endData
+  endData,
+  aircraftType
 }) {
   return (
     <>
@@ -104,7 +107,7 @@ export default function PlaneItem({
         //   color: "blue",
         // }}
         // className="planeTitle"
-        className={css.planeTitle}
+        className={css[getBgColorTitle(aircraftType)]}
       >
         {nameBrief}
       </h3>
