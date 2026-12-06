@@ -1,4 +1,5 @@
 import PropTypes from "prop-types";''
+import {ActualImageModal} from "@/components/ActualImageModal/ActualImageModal.jsx"
 import defaultImage from "./default.jpg"; //! Дефолтне зображення
 // import './PlaneItem.css'
 //! Бібліотека react-icons
@@ -188,6 +189,8 @@ export default function PlaneItem({
         <CiAirportSign1 size={iconSize.lg} className={css.iconImage} /> Реальна
         модель:
       </p>
+      {/* //? Блок зображень без модальних вікон */}
+{/* 
       <div className={css.actualImageBox}>
         {urlActual.map((image, index) => (
           <img
@@ -202,8 +205,9 @@ export default function PlaneItem({
             // width="200"
           />
         ))}
-      </div>
-
+      </div> */}
+            {/* //? Модальні вікна для блока зображень з Yet Another React Lightbox */}
+            <ActualImageModal images={urlActual} nameBrief={nameBrief} />
       {/*//! Зображення рендеряться з масиву */}
 
       <br />
