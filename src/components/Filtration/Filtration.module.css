@@ -79,6 +79,13 @@
     box-shadow: inset 0 0 16px 8px rgba(0, 0, 0, 0.3), 0 8px 16px rgba(0, 0, 0, 0.9);
 }
 
+/*//! Візуалізація активної кнопки */
+.active {
+    color: #c51900;
+    box-shadow: none;
+    outline: 1px #902a00 solid;
+}
+
 .button:hover {
     color: #d9d902;
     background-color: #902a00;
@@ -94,7 +101,13 @@
     border: 6px yellow solid;
 }
 
+.buttonBiplaneFiltration {
+    composes: button;
+    border: 6px #f59aa9 solid;
+}
+
 .buttonHelicopterFiltration {
     composes: button;
     border: 6px #9accf5 solid;
 }
+

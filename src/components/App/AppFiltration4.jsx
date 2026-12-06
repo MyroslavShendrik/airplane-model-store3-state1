@@ -15,7 +15,8 @@ export class AppFiltration4 extends Component {
   state = {
     aircraftsArr: aircrafts,
     title: "Магазин моделей літальних апаратів",
-    bgColor: "green"
+    bgColor: "green",
+    activeFilter: "all"
   };
 
   allFiltration = () => {
@@ -23,7 +24,8 @@ export class AppFiltration4 extends Component {
     this.setState({
       aircraftsArr: aircrafts,
       title: "Магазин моделей літальних апаратів",
-      bgColor: "green"
+      bgColor: "green",
+      activeFilter: "all"
     });
   };
 
@@ -35,7 +37,8 @@ export class AppFiltration4 extends Component {
     this.setState({
       aircraftsArr: planes,
       title: "Магазин моделей літаків",
-      bgColor: "yellow"
+      bgColor: "yellow",
+      activeFilter: "plane"
     });
   };
 
@@ -47,7 +50,8 @@ export class AppFiltration4 extends Component {
     this.setState({
       aircraftsArr: biplanes,
       title: "Магазин моделей біпланів",
-      bgColor: "lightpink"
+      bgColor: "lightpink",
+      activeFilter: "biplane"
     });
   }
 
@@ -60,7 +64,8 @@ export class AppFiltration4 extends Component {
     this.setState({
       aircraftsArr: helicopter,
       title: "Магазин моделей гелікоптерів",
-      bgColor: "lightblue"
+      bgColor: "lightblue",
+       activeFilter: "helicopter"
     });
 
   };
@@ -98,6 +103,7 @@ export class AppFiltration4 extends Component {
           onPlaneFiltration={this.planeFiltration}
           onBiplaneFiltration={this.biplaneFiltration}
           onHelicopterFiltration={this.helicopterFiltration}
+          activeFilter = {this.state.activeFilter}
         />
         {/* //! список літальних апаратів */}
         <Section
