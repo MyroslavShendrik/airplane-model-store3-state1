@@ -108,6 +108,7 @@ function PlanesList({ items }) {
             startData={item.manufacturing.start}
             endData={item.manufacturing.end}
             aircraftType={item.aircraftType}
+            actualFull={item.url.actualFull}
           />
         </li>
       ))}

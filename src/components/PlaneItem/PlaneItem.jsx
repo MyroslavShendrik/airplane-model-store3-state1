@@ -93,7 +93,8 @@ export default function PlaneItem({
   description,
   startData,
   endData,
-  aircraftType
+  aircraftType,
+  actualFull = urlActual
 }) {
   return (
     <>
@@ -210,6 +211,7 @@ export default function PlaneItem({
             <ActualImageModal
              images={urlActual}
              nameBrief={nameBrief}
+             imagesFull={actualFull}
             />
       {/*//! Зображення рендеряться з масиву */}
 

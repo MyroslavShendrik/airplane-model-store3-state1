@@ -27,10 +27,12 @@ export class ActualImageModal extends Component {
 
 
     render() {
-        const { images, nameBrief } = this.props;
+        const { images, nameBrief, imagesFull } = this.props;
         const {open, index} = this.state;
         //! Масив об'єктів зображень для Lightbox
-        const slides = images.map((src) => ({ src }));
+          console.log("imagesFull:",imagesFull);
+        // const slides = images.map((src) => ({ src }));
+        const slides = imagesFull.map((src) => ({ src }))
         return (
             <div className={css.actualImageBox}>
                 {images.map((image, index) => (
