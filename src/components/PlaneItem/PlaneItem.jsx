@@ -207,7 +207,10 @@ export default function PlaneItem({
         ))}
       </div> */}
             {/* //? Модальні вікна для блока зображень з Yet Another React Lightbox */}
-            <ActualImageModal images={urlActual} nameBrief={nameBrief} />
+            <ActualImageModal
+             images={urlActual}
+             nameBrief={nameBrief}
+            />
       {/*//! Зображення рендеряться з масиву */}
 
       <br />
