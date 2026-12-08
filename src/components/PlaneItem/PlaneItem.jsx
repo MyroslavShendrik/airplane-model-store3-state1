@@ -212,6 +212,8 @@ export default function PlaneItem({
              images={urlActual}
              nameBrief={nameBrief}
              imagesFull={actualFull}
+             nameFull = {nameFull}
+             description = {description}
             />
       {/*//! Зображення рендеряться з масиву */}
 
